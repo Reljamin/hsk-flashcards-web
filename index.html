@@ -15,8 +15,8 @@
 
   
 <script type="module">
-import init, * as bindings from './hsk-flashcards-c5892ca60a8ab507.js';
-const wasm = await init({ module_or_path: './hsk-flashcards-c5892ca60a8ab507_bg.wasm' });
+import init, * as bindings from './hsk-flashcards-e3fbf76612266be7.js';
+const wasm = await init({ module_or_path: './hsk-flashcards-e3fbf76612266be7_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -46,7 +46,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       height: calc(100% - env(safe-area-inset-top) - env(safe-area-inset-bottom));
     }
   </style>
-<link rel="modulepreload" href="./hsk-flashcards-c5892ca60a8ab507.js" crossorigin="anonymous" integrity="sha384-bRyd8yLBbfHQHX8nWUZxjAHVsJNhxts7dKX1McrrQaqRUZia5Fds/PN++mzlZ3cO"><link rel="preload" href="./hsk-flashcards-c5892ca60a8ab507_bg.wasm" crossorigin="anonymous" integrity="sha384-AOvIH8RzmDZGydwPGXxYdlwTNTC89qIkEC1KnrjMsFZ+8X9k57hnYJrJ2vbOhpKQ" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./hsk-flashcards-e3fbf76612266be7.js" crossorigin="anonymous" integrity="sha384-2zXQfsGIA9qjviAQnz7Bv8ZPtM/6pVCShImwxFgpLIapTBRMyv6nGfbNuZr7Vn9M"><link rel="preload" href="./hsk-flashcards-e3fbf76612266be7_bg.wasm" crossorigin="anonymous" integrity="sha384-bhYQcCaNPHioDEsOT5BGl+MDY4BKYKHmMo+8OVfczYhrntaGteXFnKfLeg9b5lWZ" as="fetch" type="application/wasm"></head>
 <body>
   <canvas id="app"></canvas>
   <script>
